@@ -103,8 +103,9 @@ Extensión, tablas y triggers ejecutados en Supabase:
 
 ## 4. VÍNCULO (URL) DE LA APLICACIÓN PUBLICADA Y GUÍA DE DESPLIEGUE
 
-### 4.1 URL de la Aplicación Publicada
-- **Enlace de Producción (Vercel)**: `https://ticket-pwa-evaluation.vercel.app` *(o el URL proporcionado tras el despliegue en Vercel)*
+### 4.1 URL de la Aplicación Publicada y Repositorio
+- **Enlace de Producción (Vercel)**: [https://pwa-evaluation-ii-l46k.vercel.app/](https://pwa-evaluation-ii-l46k.vercel.app/)
+- **Repositorio de Código Fuente (GitHub)**: [https://github.com/aleekDroid/PWA_evaluation_II.git](https://github.com/aleekDroid/PWA_evaluation_II.git)
 
 ### 4.2 Guía Paso a Paso para Despliegue Completo
 
@@ -122,7 +123,7 @@ Extensión, tablas y triggers ejecutados en Supabase:
    git add .
    git commit -m "Initial commit - PWA Gestión de Tickets"
    git branch -M main
-   git remote add origin https://github.com/TU_USUARIO/ticket-pwa.git
+   git remote add origin https://github.com/aleekDroid/PWA_evaluation_II.git
    git push -u origin main
    ```
 
