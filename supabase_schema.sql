@@ -5,11 +5,10 @@
 -- 1. Habilitar extensión pgcrypto para encriptación segura de contraseñas
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
--- 2. Eliminar tablas y triggers previos si existen para permitir re-ejecución limpia
-DROP TRIGGER IF EXISTS trg_ticket_resolved_at ON public.tickets;
-DROP FUNCTION IF EXISTS public.handle_ticket_resolution();
-DROP TABLE IF EXISTS public.tickets;
-DROP TABLE IF EXISTS public.profiles;
+-- 2. Eliminar tablas y funciones previas si existen (CASCADE elimina automáticamente triggers vinculados)
+DROP TABLE IF EXISTS public.tickets CASCADE;
+DROP TABLE IF EXISTS public.profiles CASCADE;
+DROP FUNCTION IF EXISTS public.handle_ticket_resolution() CASCADE;
 
 -- 3. Crear tabla pública de Perfiles de Usuario (profiles)
 CREATE TABLE public.profiles (
